@@ -3,6 +3,7 @@
 #include <vector>
 #include "fish2658.cpp"
 #include "wordgame.h"
+#include "lcs.h"
 
 class WeightedUnionFind {
 public:
@@ -104,6 +105,11 @@ int main() {
     Solution s;
     std::cout <<  s.maxAreaOfIsland(grid);*/
     std::string s;
+    std::string s2;
     std::cin >> s;
-    std::cout << wordgame(s);
+    std::cin >> s2;
+    std::cout << lcs(s,s2, 0) << std::endl;
+    std::cout << lcs(s,s2, 1) << std::endl;
+
+
 }
