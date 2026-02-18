@@ -9,4 +9,6 @@ add_executable(leetcode main.cpp
         wordgame.h
         lcs.cpp
         lcs.h
+        knearestpoints.cpp
+        knearestpoints.h
 )
